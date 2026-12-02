@@ -1,0 +1,101 @@
+[
+  {
+    "_id": {
+      "$oid": "636174000000000000000001"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Remeras",
+    "sortOrder": 1,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "636174000000000000000002"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Pantalones",
+    "sortOrder": 2,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "636174000000000000000003"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Camperas",
+    "sortOrder": 3,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "636174000000000000000004"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Accesorios",
+    "sortOrder": 4,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "636174000000000000000005"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Remeras",
+    "sortOrder": 1,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "636174000000000000000006"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Pantalones",
+    "sortOrder": 2,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "636174000000000000000007"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Camperas",
+    "sortOrder": 3,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "636174000000000000000008"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Accesorios",
+    "sortOrder": 4,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "636174000000000000000009"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Temporada vieja (prueba)",
+    "sortOrder": 99,
+    "active": false
+  }
+]

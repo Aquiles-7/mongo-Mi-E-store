@@ -1,0 +1,6 @@
+# Secrets and local database files: never commit these
+/secrets/
+/data/
+*.log
+.env
+node_modules/

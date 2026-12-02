@@ -1,0 +1,1522 @@
+[
+  {
+    "_id": {
+      "$oid": "766172000000000000000001"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000001"
+    },
+    "productName": "Remera básica algodón",
+    "size": "S",
+    "color": "Blanco",
+    "sku": "AUR-01-BLA-S",
+    "barcode": "779000000001",
+    "price": 1499000,
+    "physicalStock": 3,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000002"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000001"
+    },
+    "productName": "Remera básica algodón",
+    "size": "S",
+    "color": "Negro",
+    "sku": "AUR-01-NEG-S",
+    "barcode": "779000000002",
+    "price": 1499000,
+    "physicalStock": 28,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000003"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000001"
+    },
+    "productName": "Remera básica algodón",
+    "size": "M",
+    "color": "Blanco",
+    "sku": "AUR-01-BLA-M",
+    "barcode": "779000000003",
+    "price": 1499000,
+    "physicalStock": 16,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000004"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000001"
+    },
+    "productName": "Remera básica algodón",
+    "size": "M",
+    "color": "Negro",
+    "sku": "AUR-01-NEG-M",
+    "barcode": "779000000004",
+    "price": 1499000,
+    "physicalStock": 26,
+    "reservedStock": 2,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000005"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000001"
+    },
+    "productName": "Remera básica algodón",
+    "size": "L",
+    "color": "Blanco",
+    "sku": "AUR-01-BLA-L",
+    "barcode": "779000000005",
+    "price": 1499000,
+    "physicalStock": 24,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000006"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000001"
+    },
+    "productName": "Remera básica algodón",
+    "size": "L",
+    "color": "Negro",
+    "sku": "AUR-01-NEG-L",
+    "barcode": "779000000006",
+    "price": 1499000,
+    "physicalStock": 13,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000007"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000002"
+    },
+    "productName": "Remera oversize estampada",
+    "size": "M",
+    "color": "Negro",
+    "sku": "AUR-02-NEG-M",
+    "barcode": "779000000007",
+    "price": 1899000,
+    "physicalStock": 8,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000008"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000002"
+    },
+    "productName": "Remera oversize estampada",
+    "size": "M",
+    "color": "Arena",
+    "sku": "AUR-02-ARE-M",
+    "barcode": "779000000008",
+    "price": 1899000,
+    "physicalStock": 4,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000009"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000002"
+    },
+    "productName": "Remera oversize estampada",
+    "size": "L",
+    "color": "Negro",
+    "sku": "AUR-02-NEG-L",
+    "barcode": "779000000009",
+    "price": 1899000,
+    "physicalStock": 19,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000010"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000002"
+    },
+    "productName": "Remera oversize estampada",
+    "size": "L",
+    "color": "Arena",
+    "sku": "AUR-02-ARE-L",
+    "barcode": "779000000010",
+    "price": 1899000,
+    "physicalStock": 11,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000011"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000003"
+    },
+    "productName": "Remera deportiva dry-fit",
+    "size": "S",
+    "color": "Azul",
+    "sku": "AUR-03-AZU-S",
+    "barcode": "779000000011",
+    "price": 2199000,
+    "physicalStock": 10,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000012"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000003"
+    },
+    "productName": "Remera deportiva dry-fit",
+    "size": "M",
+    "color": "Azul",
+    "sku": "AUR-03-AZU-M",
+    "barcode": "779000000012",
+    "price": 2199000,
+    "physicalStock": 21,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000013"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000003"
+    },
+    "productName": "Remera deportiva dry-fit",
+    "size": "L",
+    "color": "Azul",
+    "sku": "AUR-03-AZU-L",
+    "barcode": "779000000013",
+    "price": 2199000,
+    "physicalStock": 29,
+    "reservedStock": 1,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000014"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000004"
+    },
+    "productName": "Jean recto clásico",
+    "size": "38",
+    "color": "Azul",
+    "sku": "AUR-04-AZU-38",
+    "barcode": "779000000014",
+    "price": 4299000,
+    "physicalStock": 25,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000015"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000004"
+    },
+    "productName": "Jean recto clásico",
+    "size": "40",
+    "color": "Azul",
+    "sku": "AUR-04-AZU-40",
+    "barcode": "779000000015",
+    "price": 4299000,
+    "physicalStock": 5,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000016"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000004"
+    },
+    "productName": "Jean recto clásico",
+    "size": "42",
+    "color": "Azul",
+    "sku": "AUR-04-AZU-42",
+    "barcode": "779000000016",
+    "price": 4299000,
+    "physicalStock": 20,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000017"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000005"
+    },
+    "productName": "Jogger cargo",
+    "size": "S",
+    "color": "Verde",
+    "sku": "AUR-05-VER-S",
+    "barcode": "779000000017",
+    "price": 3899000,
+    "physicalStock": 18,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000018"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000005"
+    },
+    "productName": "Jogger cargo",
+    "size": "S",
+    "color": "Negro",
+    "sku": "AUR-05-NEG-S",
+    "barcode": "779000000018",
+    "price": 3899000,
+    "physicalStock": 19,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000019"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000005"
+    },
+    "productName": "Jogger cargo",
+    "size": "M",
+    "color": "Verde",
+    "sku": "AUR-05-VER-M",
+    "barcode": "779000000019",
+    "price": 3899000,
+    "physicalStock": 30,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000020"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000005"
+    },
+    "productName": "Jogger cargo",
+    "size": "M",
+    "color": "Negro",
+    "sku": "AUR-05-NEG-M",
+    "barcode": "779000000020",
+    "price": 3899000,
+    "physicalStock": 12,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000021"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000005"
+    },
+    "productName": "Jogger cargo",
+    "size": "L",
+    "color": "Verde",
+    "sku": "AUR-05-VER-L",
+    "barcode": "779000000021",
+    "price": 3899000,
+    "physicalStock": 18,
+    "reservedStock": 1,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000022"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000005"
+    },
+    "productName": "Jogger cargo",
+    "size": "L",
+    "color": "Negro",
+    "sku": "AUR-05-NEG-L",
+    "barcode": "779000000022",
+    "price": 3899000,
+    "physicalStock": 2,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000023"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000006"
+    },
+    "productName": "Short de baño",
+    "size": "M",
+    "color": "Celeste",
+    "sku": "AUR-06-CEL-M",
+    "barcode": "779000000023",
+    "price": 1999000,
+    "physicalStock": 15,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000024"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000006"
+    },
+    "productName": "Short de baño",
+    "size": "M",
+    "color": "Coral",
+    "sku": "AUR-06-COR-M",
+    "barcode": "779000000024",
+    "price": 1999000,
+    "physicalStock": 23,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000025"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000006"
+    },
+    "productName": "Short de baño",
+    "size": "L",
+    "color": "Celeste",
+    "sku": "AUR-06-CEL-L",
+    "barcode": "779000000025",
+    "price": 1999000,
+    "physicalStock": 16,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000026"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000006"
+    },
+    "productName": "Short de baño",
+    "size": "L",
+    "color": "Coral",
+    "sku": "AUR-06-COR-L",
+    "barcode": "779000000026",
+    "price": 1999000,
+    "physicalStock": 22,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000027"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000007"
+    },
+    "productName": "Campera de abrigo",
+    "size": "M",
+    "color": "Negro",
+    "sku": "AUR-07-NEG-M",
+    "barcode": "779000000027",
+    "price": 7999000,
+    "physicalStock": 11,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000028"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000007"
+    },
+    "productName": "Campera de abrigo",
+    "size": "M",
+    "color": "Gris",
+    "sku": "AUR-07-GRI-M",
+    "barcode": "779000000028",
+    "price": 7999000,
+    "physicalStock": 11,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000029"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000007"
+    },
+    "productName": "Campera de abrigo",
+    "size": "L",
+    "color": "Negro",
+    "sku": "AUR-07-NEG-L",
+    "barcode": "779000000029",
+    "price": 7999000,
+    "physicalStock": 3,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000030"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000007"
+    },
+    "productName": "Campera de abrigo",
+    "size": "L",
+    "color": "Gris",
+    "sku": "AUR-07-GRI-L",
+    "barcode": "779000000030",
+    "price": 7999000,
+    "physicalStock": 27,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000031"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000007"
+    },
+    "productName": "Campera de abrigo",
+    "size": "XL",
+    "color": "Negro",
+    "sku": "AUR-07-NEG-XL",
+    "barcode": "779000000031",
+    "price": 7999000,
+    "physicalStock": 27,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000032"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000007"
+    },
+    "productName": "Campera de abrigo",
+    "size": "XL",
+    "color": "Gris",
+    "sku": "AUR-07-GRI-XL",
+    "barcode": "779000000032",
+    "price": 7999000,
+    "physicalStock": 17,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000033"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000008"
+    },
+    "productName": "Rompevientos liviano",
+    "size": "S",
+    "color": "Rojo",
+    "sku": "AUR-08-ROJ-S",
+    "barcode": "779000000033",
+    "price": 5499000,
+    "physicalStock": 9,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000034"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000008"
+    },
+    "productName": "Rompevientos liviano",
+    "size": "M",
+    "color": "Rojo",
+    "sku": "AUR-08-ROJ-M",
+    "barcode": "779000000034",
+    "price": 5499000,
+    "physicalStock": 10,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000035"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000009"
+    },
+    "productName": "Gorra visera curva",
+    "size": "ÚNICO",
+    "color": "Negro",
+    "sku": "AUR-09-NEG-UNICO",
+    "barcode": "779000000035",
+    "price": 999000,
+    "physicalStock": 20,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000036"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000009"
+    },
+    "productName": "Gorra visera curva",
+    "size": "ÚNICO",
+    "color": "Beige",
+    "sku": "AUR-09-BEI-UNICO",
+    "barcode": "779000000036",
+    "price": 999000,
+    "physicalStock": 6,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000037"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000010"
+    },
+    "productName": "Cinturón de cuero",
+    "size": "90",
+    "color": "Marrón",
+    "sku": "AUR-10-MAR-90",
+    "barcode": "779000000037",
+    "price": 1599000,
+    "physicalStock": 0,
+    "reservedStock": 0,
+    "active": false
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000038"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000010"
+    },
+    "productName": "Cinturón de cuero",
+    "size": "100",
+    "color": "Marrón",
+    "sku": "AUR-10-MAR-100",
+    "barcode": "779000000038",
+    "price": 1599000,
+    "physicalStock": 0,
+    "reservedStock": 0,
+    "active": false
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000039"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000011"
+    },
+    "productName": "Remera urbana básica algodón",
+    "size": "S",
+    "color": "Blanco",
+    "sku": "NUR-01-BLA-S",
+    "barcode": "779000000039",
+    "price": 1619000,
+    "physicalStock": 3,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000040"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000011"
+    },
+    "productName": "Remera urbana básica algodón",
+    "size": "S",
+    "color": "Negro",
+    "sku": "NUR-01-NEG-S",
+    "barcode": "779000000040",
+    "price": 1619000,
+    "physicalStock": 13,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000041"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000011"
+    },
+    "productName": "Remera urbana básica algodón",
+    "size": "M",
+    "color": "Blanco",
+    "sku": "NUR-01-BLA-M",
+    "barcode": "779000000041",
+    "price": 1619000,
+    "physicalStock": 19,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000042"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000011"
+    },
+    "productName": "Remera urbana básica algodón",
+    "size": "M",
+    "color": "Negro",
+    "sku": "NUR-01-NEG-M",
+    "barcode": "779000000042",
+    "price": 1619000,
+    "physicalStock": 19,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000043"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000011"
+    },
+    "productName": "Remera urbana básica algodón",
+    "size": "L",
+    "color": "Blanco",
+    "sku": "NUR-01-BLA-L",
+    "barcode": "779000000043",
+    "price": 1619000,
+    "physicalStock": 27,
+    "reservedStock": 2,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000044"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000011"
+    },
+    "productName": "Remera urbana básica algodón",
+    "size": "L",
+    "color": "Negro",
+    "sku": "NUR-01-NEG-L",
+    "barcode": "779000000044",
+    "price": 1619000,
+    "physicalStock": 26,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000045"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000012"
+    },
+    "productName": "Remera urbana oversize estampada",
+    "size": "M",
+    "color": "Negro",
+    "sku": "NUR-02-NEG-M",
+    "barcode": "779000000045",
+    "price": 2051000,
+    "physicalStock": 22,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000046"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000012"
+    },
+    "productName": "Remera urbana oversize estampada",
+    "size": "M",
+    "color": "Arena",
+    "sku": "NUR-02-ARE-M",
+    "barcode": "779000000046",
+    "price": 2051000,
+    "physicalStock": 3,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000047"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000012"
+    },
+    "productName": "Remera urbana oversize estampada",
+    "size": "L",
+    "color": "Negro",
+    "sku": "NUR-02-NEG-L",
+    "barcode": "779000000047",
+    "price": 2051000,
+    "physicalStock": 33,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000048"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000012"
+    },
+    "productName": "Remera urbana oversize estampada",
+    "size": "L",
+    "color": "Arena",
+    "sku": "NUR-02-ARE-L",
+    "barcode": "779000000048",
+    "price": 2051000,
+    "physicalStock": 25,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000049"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000013"
+    },
+    "productName": "Remera urbana deportiva dry-fit",
+    "size": "S",
+    "color": "Azul",
+    "sku": "NUR-03-AZU-S",
+    "barcode": "779000000049",
+    "price": 2375000,
+    "physicalStock": 23,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000050"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000013"
+    },
+    "productName": "Remera urbana deportiva dry-fit",
+    "size": "M",
+    "color": "Azul",
+    "sku": "NUR-03-AZU-M",
+    "barcode": "779000000050",
+    "price": 2375000,
+    "physicalStock": 10,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000051"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000013"
+    },
+    "productName": "Remera urbana deportiva dry-fit",
+    "size": "L",
+    "color": "Azul",
+    "sku": "NUR-03-AZU-L",
+    "barcode": "779000000051",
+    "price": 2375000,
+    "physicalStock": 30,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000052"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000014"
+    },
+    "productName": "Jean recto clásico",
+    "size": "38",
+    "color": "Azul",
+    "sku": "NUR-04-AZU-38",
+    "barcode": "779000000052",
+    "price": 4643000,
+    "physicalStock": 26,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000053"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000014"
+    },
+    "productName": "Jean recto clásico",
+    "size": "40",
+    "color": "Azul",
+    "sku": "NUR-04-AZU-40",
+    "barcode": "779000000053",
+    "price": 4643000,
+    "physicalStock": 5,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000054"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000014"
+    },
+    "productName": "Jean recto clásico",
+    "size": "42",
+    "color": "Azul",
+    "sku": "NUR-04-AZU-42",
+    "barcode": "779000000054",
+    "price": 4643000,
+    "physicalStock": 13,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000055"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000015"
+    },
+    "productName": "Jogger cargo",
+    "size": "S",
+    "color": "Verde",
+    "sku": "NUR-05-VER-S",
+    "barcode": "779000000055",
+    "price": 4211000,
+    "physicalStock": 17,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000056"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000015"
+    },
+    "productName": "Jogger cargo",
+    "size": "S",
+    "color": "Negro",
+    "sku": "NUR-05-NEG-S",
+    "barcode": "779000000056",
+    "price": 4211000,
+    "physicalStock": 6,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000057"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000015"
+    },
+    "productName": "Jogger cargo",
+    "size": "M",
+    "color": "Verde",
+    "sku": "NUR-05-VER-M",
+    "barcode": "779000000057",
+    "price": 4211000,
+    "physicalStock": 23,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000058"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000015"
+    },
+    "productName": "Jogger cargo",
+    "size": "M",
+    "color": "Negro",
+    "sku": "NUR-05-NEG-M",
+    "barcode": "779000000058",
+    "price": 4211000,
+    "physicalStock": 13,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000059"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000015"
+    },
+    "productName": "Jogger cargo",
+    "size": "L",
+    "color": "Verde",
+    "sku": "NUR-05-VER-L",
+    "barcode": "779000000059",
+    "price": 4211000,
+    "physicalStock": 17,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000060"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000015"
+    },
+    "productName": "Jogger cargo",
+    "size": "L",
+    "color": "Negro",
+    "sku": "NUR-05-NEG-L",
+    "barcode": "779000000060",
+    "price": 4211000,
+    "physicalStock": 5,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000061"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000016"
+    },
+    "productName": "Short de baño",
+    "size": "M",
+    "color": "Celeste",
+    "sku": "NUR-06-CEL-M",
+    "barcode": "779000000061",
+    "price": 2159000,
+    "physicalStock": 29,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000062"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000016"
+    },
+    "productName": "Short de baño",
+    "size": "M",
+    "color": "Coral",
+    "sku": "NUR-06-COR-M",
+    "barcode": "779000000062",
+    "price": 2159000,
+    "physicalStock": 27,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000063"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000016"
+    },
+    "productName": "Short de baño",
+    "size": "L",
+    "color": "Celeste",
+    "sku": "NUR-06-CEL-L",
+    "barcode": "779000000063",
+    "price": 2159000,
+    "physicalStock": 16,
+    "reservedStock": 2,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000064"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000016"
+    },
+    "productName": "Short de baño",
+    "size": "L",
+    "color": "Coral",
+    "sku": "NUR-06-COR-L",
+    "barcode": "779000000064",
+    "price": 2159000,
+    "physicalStock": 19,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000065"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000017"
+    },
+    "productName": "Campera de abrigo",
+    "size": "M",
+    "color": "Negro",
+    "sku": "NUR-07-NEG-M",
+    "barcode": "779000000065",
+    "price": 8639000,
+    "physicalStock": 11,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000066"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000017"
+    },
+    "productName": "Campera de abrigo",
+    "size": "M",
+    "color": "Gris",
+    "sku": "NUR-07-GRI-M",
+    "barcode": "779000000066",
+    "price": 8639000,
+    "physicalStock": 13,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000067"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000017"
+    },
+    "productName": "Campera de abrigo",
+    "size": "L",
+    "color": "Negro",
+    "sku": "NUR-07-NEG-L",
+    "barcode": "779000000067",
+    "price": 8639000,
+    "physicalStock": 4,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000068"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000017"
+    },
+    "productName": "Campera de abrigo",
+    "size": "L",
+    "color": "Gris",
+    "sku": "NUR-07-GRI-L",
+    "barcode": "779000000068",
+    "price": 8639000,
+    "physicalStock": 12,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000069"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000017"
+    },
+    "productName": "Campera de abrigo",
+    "size": "XL",
+    "color": "Negro",
+    "sku": "NUR-07-NEG-XL",
+    "barcode": "779000000069",
+    "price": 8639000,
+    "physicalStock": 14,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000070"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000017"
+    },
+    "productName": "Campera de abrigo",
+    "size": "XL",
+    "color": "Gris",
+    "sku": "NUR-07-GRI-XL",
+    "barcode": "779000000070",
+    "price": 8639000,
+    "physicalStock": 9,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000071"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000018"
+    },
+    "productName": "Rompevientos liviano",
+    "size": "S",
+    "color": "Rojo",
+    "sku": "NUR-08-ROJ-S",
+    "barcode": "779000000071",
+    "price": 5939000,
+    "physicalStock": 25,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000072"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000018"
+    },
+    "productName": "Rompevientos liviano",
+    "size": "M",
+    "color": "Rojo",
+    "sku": "NUR-08-ROJ-M",
+    "barcode": "779000000072",
+    "price": 5939000,
+    "physicalStock": 25,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000073"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000019"
+    },
+    "productName": "Gorra visera curva",
+    "size": "ÚNICO",
+    "color": "Negro",
+    "sku": "NUR-09-NEG-UNICO",
+    "barcode": "779000000073",
+    "price": 1079000,
+    "physicalStock": 25,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000074"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000019"
+    },
+    "productName": "Gorra visera curva",
+    "size": "ÚNICO",
+    "color": "Beige",
+    "sku": "NUR-09-BEI-UNICO",
+    "barcode": "779000000074",
+    "price": 1079000,
+    "physicalStock": 4,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000075"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000020"
+    },
+    "productName": "Cinturón de cuero",
+    "size": "90",
+    "color": "Marrón",
+    "sku": "NUR-10-MAR-90",
+    "barcode": "779000000075",
+    "price": 1727000,
+    "physicalStock": 14,
+    "reservedStock": 0,
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "766172000000000000000076"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "productId": {
+      "$oid": "70726f640000000000000020"
+    },
+    "productName": "Cinturón de cuero",
+    "size": "100",
+    "color": "Marrón",
+    "sku": "NUR-10-MAR-100",
+    "barcode": "779000000076",
+    "price": 1727000,
+    "physicalStock": 19,
+    "reservedStock": 0,
+    "active": true
+  }
+]

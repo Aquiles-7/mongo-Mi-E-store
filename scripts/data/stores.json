@@ -1,0 +1,38 @@
+[
+  {
+    "_id": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Indumentaria Aurora",
+    "slug": "indumentaria-aurora",
+    "contact": {
+      "phone": "+54 261 555-0101",
+      "email": "hola@aurora.demo.test",
+      "address": "Calle Ficticia 123, Mendoza"
+    },
+    "catalogActive": true,
+    "reservationExpiryHours": 48,
+    "status": "ACTIVE",
+    "createdAt": {
+      "$date": "2026-09-15T13:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Norte Urbano",
+    "slug": "norte-urbano",
+    "contact": {
+      "phone": "+54 261 555-0202",
+      "email": "contacto@norteurbano.demo.test",
+      "address": "Avenida Inventada 456, Godoy Cruz"
+    },
+    "catalogActive": true,
+    "reservationExpiryHours": 24,
+    "status": "ACTIVE",
+    "createdAt": {
+      "$date": "2026-09-20T14:00:00.000Z"
+    }
+  }
+]

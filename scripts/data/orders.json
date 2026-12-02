@@ -1,0 +1,667 @@
+[
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000001"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "code": "PED-79ECE413E",
+    "date": {
+      "$date": "2026-11-04T12:30:00.000Z"
+    },
+    "status": "DELIVERED",
+    "expiresAt": {
+      "$date": "2026-11-06T12:30:00.000Z"
+    },
+    "deliveryMethod": "PICKUP",
+    "customer": {
+      "name": "Luis Gómez Demo",
+      "contact": {
+        "phone": "+54 261 555-0301",
+        "email": "cliente1@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000032"
+        },
+        "productName": "Campera de abrigo",
+        "size": "XL",
+        "color": "Gris",
+        "quantity": 1,
+        "unitPrice": 7999000,
+        "subtotal": 7999000
+      },
+      {
+        "variantId": {
+          "$oid": "766172000000000000000013"
+        },
+        "productName": "Remera deportiva dry-fit",
+        "size": "L",
+        "color": "Azul",
+        "quantity": 1,
+        "unitPrice": 2199000,
+        "subtotal": 2199000
+      }
+    ],
+    "total": 10198000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-04T12:30:00.000Z"
+        },
+        "userId": null
+      },
+      {
+        "status": "DELIVERED",
+        "date": {
+          "$date": "2026-11-05T13:00:00.000Z"
+        },
+        "userId": {
+          "$oid": "757365720000000000000003"
+        }
+      }
+    ],
+    "saleId": {
+      "$oid": "73616c650000000000000005"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000002"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "code": "PED-79EII326S",
+    "date": {
+      "$date": "2026-11-06T14:00:00.000Z"
+    },
+    "status": "EXPIRED",
+    "expiresAt": {
+      "$date": "2026-11-08T14:00:00.000Z"
+    },
+    "deliveryMethod": "SHIPPING",
+    "customer": {
+      "name": "Carla Rossi Demo",
+      "contact": {
+        "phone": "+54 261 555-0302",
+        "email": "cliente2@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000008"
+        },
+        "productName": "Remera oversize estampada",
+        "size": "M",
+        "color": "Arena",
+        "quantity": 1,
+        "unitPrice": 1899000,
+        "subtotal": 1899000
+      },
+      {
+        "variantId": {
+          "$oid": "766172000000000000000007"
+        },
+        "productName": "Remera oversize estampada",
+        "size": "M",
+        "color": "Negro",
+        "quantity": 1,
+        "unitPrice": 1899000,
+        "subtotal": 1899000
+      }
+    ],
+    "total": 3798000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-06T14:00:00.000Z"
+        },
+        "userId": null
+      },
+      {
+        "status": "EXPIRED",
+        "date": {
+          "$date": "2026-11-08T14:05:00.000Z"
+        },
+        "userId": null
+      }
+    ],
+    "shippingAddress": {
+      "street": "Calle Falsa 100",
+      "city": "Mendoza"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000003"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "code": "PED-79EOM23A6",
+    "date": {
+      "$date": "2026-11-06T14:00:00.000Z"
+    },
+    "status": "DELIVERED",
+    "expiresAt": {
+      "$date": "2026-11-07T14:00:00.000Z"
+    },
+    "deliveryMethod": "PICKUP",
+    "customer": {
+      "name": "Diego Sosa Demo",
+      "contact": {
+        "phone": "+54 261 555-0303",
+        "email": "cliente3@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000041"
+        },
+        "productName": "Remera urbana básica algodón",
+        "size": "M",
+        "color": "Blanco",
+        "quantity": 1,
+        "unitPrice": 1619000,
+        "subtotal": 1619000
+      },
+      {
+        "variantId": {
+          "$oid": "766172000000000000000046"
+        },
+        "productName": "Remera urbana oversize estampada",
+        "size": "M",
+        "color": "Arena",
+        "quantity": 1,
+        "unitPrice": 2051000,
+        "subtotal": 2051000
+      }
+    ],
+    "total": 3670000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-06T14:00:00.000Z"
+        },
+        "userId": null
+      },
+      {
+        "status": "DELIVERED",
+        "date": {
+          "$date": "2026-11-06T20:00:00.000Z"
+        },
+        "userId": {
+          "$oid": "757365720000000000000009"
+        }
+      }
+    ],
+    "saleId": {
+      "$oid": "73616c650000000000000010"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000004"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "code": "PED-79EUQ14DK",
+    "date": {
+      "$date": "2026-11-10T13:00:00.000Z"
+    },
+    "status": "CANCELLED",
+    "expiresAt": {
+      "$date": "2026-11-12T13:00:00.000Z"
+    },
+    "deliveryMethod": "SHIPPING",
+    "customer": {
+      "name": "Marta Lima Demo",
+      "contact": {
+        "phone": "+54 261 555-0304",
+        "email": "cliente4@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000014"
+        },
+        "productName": "Jean recto clásico",
+        "size": "38",
+        "color": "Azul",
+        "quantity": 1,
+        "unitPrice": 4299000,
+        "subtotal": 4299000
+      },
+      {
+        "variantId": {
+          "$oid": "766172000000000000000007"
+        },
+        "productName": "Remera oversize estampada",
+        "size": "M",
+        "color": "Negro",
+        "quantity": 1,
+        "unitPrice": 1899000,
+        "subtotal": 1899000
+      }
+    ],
+    "total": 6198000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-10T13:00:00.000Z"
+        },
+        "userId": null
+      },
+      {
+        "status": "CANCELLED",
+        "date": {
+          "$date": "2026-11-11T20:00:00.000Z"
+        },
+        "userId": {
+          "$oid": "757365720000000000000002"
+        }
+      }
+    ],
+    "shippingAddress": {
+      "street": "Av. Ejemplo 900",
+      "city": "Godoy Cruz"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000005"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "code": "PED-79F0U05GY",
+    "date": {
+      "$date": "2026-11-12T13:00:00.000Z"
+    },
+    "status": "CANCELLED",
+    "expiresAt": {
+      "$date": "2026-11-13T13:00:00.000Z"
+    },
+    "deliveryMethod": "PICKUP",
+    "customer": {
+      "name": "Hugo Paz Demo",
+      "contact": {
+        "phone": "+54 261 555-0305",
+        "email": "cliente5@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000059"
+        },
+        "productName": "Jogger cargo",
+        "size": "L",
+        "color": "Verde",
+        "quantity": 2,
+        "unitPrice": 4211000,
+        "subtotal": 8422000
+      }
+    ],
+    "total": 8422000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-12T13:00:00.000Z"
+        },
+        "userId": null
+      },
+      {
+        "status": "CANCELLED",
+        "date": {
+          "$date": "2026-11-13T15:00:00.000Z"
+        },
+        "userId": {
+          "$oid": "757365720000000000000010"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000006"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "code": "PED-79F6XZ6KC",
+    "date": {
+      "$date": "2026-11-14T13:45:00.000Z"
+    },
+    "status": "DELIVERED",
+    "expiresAt": {
+      "$date": "2026-11-16T13:45:00.000Z"
+    },
+    "deliveryMethod": "SHIPPING",
+    "customer": {
+      "name": "Ana Pérez Demo",
+      "contact": {
+        "phone": "+54 261 555-0306",
+        "email": "cliente6@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000006"
+        },
+        "productName": "Remera básica algodón",
+        "size": "L",
+        "color": "Negro",
+        "quantity": 2,
+        "unitPrice": 1499000,
+        "subtotal": 2998000
+      }
+    ],
+    "total": 2998000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-14T13:45:00.000Z"
+        },
+        "userId": null
+      },
+      {
+        "status": "DELIVERED",
+        "date": {
+          "$date": "2026-11-14T19:00:00.000Z"
+        },
+        "userId": {
+          "$oid": "757365720000000000000003"
+        }
+      }
+    ],
+    "shippingAddress": {
+      "street": "Av. Ejemplo 900",
+      "city": "Mendoza"
+    },
+    "saleId": {
+      "$oid": "73616c650000000000000016"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000007"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "code": "PED-79FD1Y7NQ",
+    "date": {
+      "$date": "2026-11-17T13:00:00.000Z"
+    },
+    "status": "PENDING",
+    "expiresAt": {
+      "$date": "2026-11-19T13:00:00.000Z"
+    },
+    "deliveryMethod": "PICKUP",
+    "customer": {
+      "name": "Luis Gómez Demo",
+      "contact": {
+        "phone": "+54 261 555-0307",
+        "email": "cliente7@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000013"
+        },
+        "productName": "Remera deportiva dry-fit",
+        "size": "L",
+        "color": "Azul",
+        "quantity": 1,
+        "unitPrice": 2199000,
+        "subtotal": 2199000
+      }
+    ],
+    "total": 2199000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-17T13:00:00.000Z"
+        },
+        "userId": null
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000008"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "code": "PED-79FJ5X123",
+    "date": {
+      "$date": "2026-11-18T12:30:00.000Z"
+    },
+    "status": "DELIVERED",
+    "expiresAt": {
+      "$date": "2026-11-19T12:30:00.000Z"
+    },
+    "deliveryMethod": "SHIPPING",
+    "customer": {
+      "name": "Carla Rossi Demo",
+      "contact": {
+        "phone": "+54 261 555-0308",
+        "email": "cliente8@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000058"
+        },
+        "productName": "Jogger cargo",
+        "size": "M",
+        "color": "Negro",
+        "quantity": 1,
+        "unitPrice": 4211000,
+        "subtotal": 4211000
+      }
+    ],
+    "total": 4211000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-18T12:30:00.000Z"
+        },
+        "userId": null
+      },
+      {
+        "status": "DELIVERED",
+        "date": {
+          "$date": "2026-11-19T12:00:00.000Z"
+        },
+        "userId": {
+          "$oid": "757365720000000000000007"
+        }
+      }
+    ],
+    "shippingAddress": {
+      "street": "Av. Ejemplo 900",
+      "city": "Godoy Cruz"
+    },
+    "saleId": {
+      "$oid": "73616c650000000000000019"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000009"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "code": "PED-79FP9W25H",
+    "date": {
+      "$date": "2026-11-19T13:00:00.000Z"
+    },
+    "status": "PENDING",
+    "expiresAt": {
+      "$date": "2026-11-20T13:00:00.000Z"
+    },
+    "deliveryMethod": "PICKUP",
+    "customer": {
+      "name": "Diego Sosa Demo",
+      "contact": {
+        "phone": "+54 261 555-0309",
+        "email": "cliente9@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000063"
+        },
+        "productName": "Short de baño",
+        "size": "L",
+        "color": "Celeste",
+        "quantity": 2,
+        "unitPrice": 2159000,
+        "subtotal": 4318000
+      }
+    ],
+    "total": 4318000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-19T13:00:00.000Z"
+        },
+        "userId": null
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000010"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "code": "PED-79FVDV38V",
+    "date": {
+      "$date": "2026-11-20T13:15:00.000Z"
+    },
+    "status": "PENDING",
+    "expiresAt": {
+      "$date": "2026-11-22T13:15:00.000Z"
+    },
+    "deliveryMethod": "SHIPPING",
+    "customer": {
+      "name": "Marta Lima Demo",
+      "contact": {
+        "phone": "+54 261 555-0310",
+        "email": "cliente10@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000004"
+        },
+        "productName": "Remera básica algodón",
+        "size": "M",
+        "color": "Negro",
+        "quantity": 2,
+        "unitPrice": 1499000,
+        "subtotal": 2998000
+      },
+      {
+        "variantId": {
+          "$oid": "766172000000000000000021"
+        },
+        "productName": "Jogger cargo",
+        "size": "L",
+        "color": "Verde",
+        "quantity": 1,
+        "unitPrice": 3899000,
+        "subtotal": 3899000
+      }
+    ],
+    "total": 6897000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-20T13:15:00.000Z"
+        },
+        "userId": null
+      }
+    ],
+    "shippingAddress": {
+      "street": "Pasaje Imaginario 45",
+      "city": "Mendoza"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6f7264650000000000000011"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "code": "PED-79G1HU4C9",
+    "date": {
+      "$date": "2026-11-21T12:00:00.000Z"
+    },
+    "status": "PENDING",
+    "expiresAt": {
+      "$date": "2026-11-22T12:00:00.000Z"
+    },
+    "deliveryMethod": "PICKUP",
+    "customer": {
+      "name": "Hugo Paz Demo",
+      "contact": {
+        "phone": "+54 261 555-0311",
+        "email": "cliente11@demo.test"
+      }
+    },
+    "items": [
+      {
+        "variantId": {
+          "$oid": "766172000000000000000043"
+        },
+        "productName": "Remera urbana básica algodón",
+        "size": "L",
+        "color": "Blanco",
+        "quantity": 2,
+        "unitPrice": 1619000,
+        "subtotal": 3238000
+      }
+    ],
+    "total": 3238000,
+    "statusHistory": [
+      {
+        "status": "PENDING",
+        "date": {
+          "$date": "2026-11-21T12:00:00.000Z"
+        },
+        "userId": null
+      }
+    ]
+  }
+]

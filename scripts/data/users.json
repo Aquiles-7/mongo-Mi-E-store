@@ -1,0 +1,196 @@
+[
+  {
+    "_id": {
+      "$oid": "757365720000000000000001"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Lucía Ferrer",
+    "email": "lucia.ferrer@demo.test",
+    "role": "ADMIN",
+    "permissions": [
+      "SALES",
+      "STOCK",
+      "PRODUCTS",
+      "REPORTS",
+      "USERS",
+      "VOID_SALE"
+    ],
+    "active": true,
+    "createdAt": {
+      "$date": "2026-09-16T12:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "757365720000000000000002"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Martín Soto",
+    "email": "martin.soto@demo.test",
+    "role": "EMPLOYEE",
+    "permissions": [
+      "SALES",
+      "STOCK",
+      "PRODUCTS"
+    ],
+    "active": true,
+    "createdAt": {
+      "$date": "2026-09-16T12:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "757365720000000000000003"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Camila Ibarra",
+    "email": "camila.ibarra@demo.test",
+    "role": "EMPLOYEE",
+    "permissions": [
+      "SALES"
+    ],
+    "active": true,
+    "createdAt": {
+      "$date": "2026-09-16T12:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "757365720000000000000004"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Tomás Reyes",
+    "email": "tomas.reyes@demo.test",
+    "role": "EMPLOYEE",
+    "permissions": [
+      "SALES"
+    ],
+    "active": true,
+    "createdAt": {
+      "$date": "2026-09-16T12:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "757365720000000000000005"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Paula Giménez",
+    "email": "paula.gimenez@demo.test",
+    "role": "EMPLOYEE",
+    "permissions": [
+      "SALES"
+    ],
+    "active": false,
+    "createdAt": {
+      "$date": "2026-09-16T12:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "757365720000000000000006"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Julieta Ferrer",
+    "email": "julieta.ferrer@demo.test",
+    "role": "ADMIN",
+    "permissions": [
+      "SALES",
+      "STOCK",
+      "PRODUCTS",
+      "REPORTS",
+      "USERS",
+      "VOID_SALE"
+    ],
+    "active": true,
+    "createdAt": {
+      "$date": "2026-09-16T12:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "757365720000000000000007"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Nicolás Soto",
+    "email": "nicolas.soto@demo.test",
+    "role": "EMPLOYEE",
+    "permissions": [
+      "SALES",
+      "STOCK",
+      "PRODUCTS"
+    ],
+    "active": true,
+    "createdAt": {
+      "$date": "2026-09-16T12:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "757365720000000000000008"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Valentina Ibarra",
+    "email": "valentina.ibarra@demo.test",
+    "role": "EMPLOYEE",
+    "permissions": [
+      "SALES"
+    ],
+    "active": true,
+    "createdAt": {
+      "$date": "2026-09-16T12:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "757365720000000000000009"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Bruno Reyes",
+    "email": "bruno.reyes@demo.test",
+    "role": "EMPLOYEE",
+    "permissions": [
+      "SALES"
+    ],
+    "active": true,
+    "createdAt": {
+      "$date": "2026-09-16T12:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "757365720000000000000010"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Rocío Giménez",
+    "email": "rocio.gimenez@demo.test",
+    "role": "EMPLOYEE",
+    "permissions": [
+      "SALES"
+    ],
+    "active": true,
+    "createdAt": {
+      "$date": "2026-09-16T12:00:00.000Z"
+    }
+  }
+]

@@ -1,0 +1,524 @@
+[
+  {
+    "_id": {
+      "$oid": "70726f640000000000000001"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Remera básica algodón",
+    "categoryId": {
+      "$oid": "636174000000000000000001"
+    },
+    "images": [
+      "products/indumentaria-aurora/1-a.webp",
+      "products/indumentaria-aurora/1-b.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 83,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "remera basica algodon",
+    "description": "Remera de algodón peinado, corte regular.",
+    "material": "Algodón"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000002"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Remera oversize estampada",
+    "categoryId": {
+      "$oid": "636174000000000000000001"
+    },
+    "images": [
+      "products/indumentaria-aurora/2-a.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 42,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "remera oversize estampada",
+    "description": "Remera oversize con estampa frontal.",
+    "material": "Algodón"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000003"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Remera deportiva dry-fit",
+    "categoryId": {
+      "$oid": "636174000000000000000001"
+    },
+    "images": [],
+    "active": true,
+    "published": true,
+    "catalogViews": 65,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "remera deportiva dry-fit",
+    "material": "Poliéster"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000004"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Jean recto clásico",
+    "categoryId": {
+      "$oid": "636174000000000000000002"
+    },
+    "images": [
+      "products/indumentaria-aurora/4-a.webp",
+      "products/indumentaria-aurora/4-b.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 118,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "jean recto clasico",
+    "description": "Jean de denim rígido, tiro medio.",
+    "material": "Denim"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000005"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Jogger cargo",
+    "categoryId": {
+      "$oid": "636174000000000000000002"
+    },
+    "images": [
+      "products/indumentaria-aurora/5-a.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 71,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "jogger cargo",
+    "description": "Jogger con bolsillos laterales."
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000006"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Short de baño",
+    "categoryId": {
+      "$oid": "636174000000000000000002"
+    },
+    "images": [],
+    "active": true,
+    "published": true,
+    "catalogViews": 28,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "short de bano"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000007"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Campera de abrigo",
+    "categoryId": {
+      "$oid": "636174000000000000000003"
+    },
+    "images": [
+      "products/indumentaria-aurora/7-a.webp",
+      "products/indumentaria-aurora/7-b.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 95,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "campera de abrigo",
+    "description": "Campera acolchada con capucha.",
+    "material": "Poliéster"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000008"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Rompevientos liviano",
+    "categoryId": {
+      "$oid": "636174000000000000000003"
+    },
+    "images": [
+      "products/indumentaria-aurora/8-a.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 44,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "rompevientos liviano",
+    "description": "Rompevientos impermeable plegable."
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000009"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Gorra visera curva",
+    "categoryId": {
+      "$oid": "636174000000000000000004"
+    },
+    "images": [],
+    "active": true,
+    "published": true,
+    "catalogViews": 110,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "gorra visera curva"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000010"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000001"
+    },
+    "name": "Cinturón de cuero",
+    "categoryId": {
+      "$oid": "636174000000000000000004"
+    },
+    "images": [
+      "products/indumentaria-aurora/10-a.webp",
+      "products/indumentaria-aurora/10-b.webp"
+    ],
+    "active": false,
+    "published": true,
+    "catalogViews": 59,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "cinturon de cuero",
+    "description": "Cinturón de cuero vacuno con hebilla metálica.",
+    "material": "Cuero"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000011"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Remera urbana básica algodón",
+    "categoryId": {
+      "$oid": "636174000000000000000005"
+    },
+    "images": [
+      "products/norte-urbano/1-a.webp",
+      "products/norte-urbano/1-b.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 39,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "remera urbana basica algodon",
+    "description": "Remera de algodón peinado, corte regular.",
+    "material": "Algodón"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000012"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Remera urbana oversize estampada",
+    "categoryId": {
+      "$oid": "636174000000000000000005"
+    },
+    "images": [
+      "products/norte-urbano/2-a.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 21,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "remera urbana oversize estampada",
+    "description": "Remera oversize con estampa frontal.",
+    "material": "Algodón"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000013"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Remera urbana deportiva dry-fit",
+    "categoryId": {
+      "$oid": "636174000000000000000005"
+    },
+    "images": [],
+    "active": true,
+    "published": true,
+    "catalogViews": 117,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "remera urbana deportiva dry-fit",
+    "material": "Poliéster"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000014"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Jean recto clásico",
+    "categoryId": {
+      "$oid": "636174000000000000000006"
+    },
+    "images": [
+      "products/norte-urbano/4-a.webp",
+      "products/norte-urbano/4-b.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 80,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "jean recto clasico",
+    "description": "Jean de denim rígido, tiro medio.",
+    "material": "Denim"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000015"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Jogger cargo",
+    "categoryId": {
+      "$oid": "636174000000000000000006"
+    },
+    "images": [
+      "products/norte-urbano/5-a.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 30,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "jogger cargo",
+    "description": "Jogger con bolsillos laterales."
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000016"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Short de baño",
+    "categoryId": {
+      "$oid": "636174000000000000000006"
+    },
+    "images": [],
+    "active": true,
+    "published": false,
+    "catalogViews": 100,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "short de bano"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000017"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Campera de abrigo",
+    "categoryId": {
+      "$oid": "636174000000000000000007"
+    },
+    "images": [
+      "products/norte-urbano/7-a.webp",
+      "products/norte-urbano/7-b.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 84,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "campera de abrigo",
+    "description": "Campera acolchada con capucha.",
+    "material": "Poliéster"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000018"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Rompevientos liviano",
+    "categoryId": {
+      "$oid": "636174000000000000000007"
+    },
+    "images": [
+      "products/norte-urbano/8-a.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 65,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "rompevientos liviano",
+    "description": "Rompevientos impermeable plegable."
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000019"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Gorra visera curva",
+    "categoryId": {
+      "$oid": "636174000000000000000008"
+    },
+    "images": [],
+    "active": true,
+    "published": true,
+    "catalogViews": 32,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "gorra visera curva"
+  },
+  {
+    "_id": {
+      "$oid": "70726f640000000000000020"
+    },
+    "storeId": {
+      "$oid": "73746f720000000000000002"
+    },
+    "name": "Cinturón de cuero",
+    "categoryId": {
+      "$oid": "636174000000000000000008"
+    },
+    "images": [
+      "products/norte-urbano/10-a.webp",
+      "products/norte-urbano/10-b.webp"
+    ],
+    "active": true,
+    "published": true,
+    "catalogViews": 60,
+    "createdAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-25T15:00:00.000Z"
+    },
+    "searchName": "cinturon de cuero",
+    "description": "Cinturón de cuero vacuno con hebilla metálica.",
+    "material": "Cuero"
+  }
+]
